@@ -1,0 +1,41 @@
+# LangChain 核心框架
+langchain==1.2.12
+langchain-core==1.2.18
+langchain-community==0.4.1
+langchain-classic==1.0.2
+langchain-text-splitters==1.1.1
+langchain-experimental==0.4.1
+
+# LangSmith 课程追踪调试用
+langsmith
+
+# 交互式笔记
+jupyter
+
+# Ollama 本地大模型
+langchain-ollama==1.0.1
+ollama==0.6.2
+
+# LangGraph Agent 主线（去掉 postgres 持久化，避免编译报错）
+langgraph==1.1.2
+langgraph-prebuilt==1.0.8
+langgraph-checkpoint==4.0.1
+langgraph-sdk==0.3.9
+
+# MCP
+mcp==1.27.0
+fastmcp==3.2.4
+langchain-mcp-adapters==0.2.1
+
+# 各大模型适配器
+openai==2.26.0
+anthropic==0.84.0
+langchain-openai==1.1.11
+langchain-deepseek==1.0.1
+langchain-anthropic==1.3.4
+
+# RAG 文档处理补充
+python-dotenv
+pypdf
+pdfplumber
+milvus-lite
