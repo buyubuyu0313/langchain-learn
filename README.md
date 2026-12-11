@@ -14,3 +14,7 @@
 ## 目录
 
 - `L01`—`L10` 每个节点一个文件夹，放当天的链、对照笔记、note.md
+
+## 每天收尾
+
+`bash scripts/push-all.sh`：Gitee 必推，GitHub 能连才推。
