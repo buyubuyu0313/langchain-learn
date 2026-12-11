@@ -11,6 +11,10 @@
 - 依赖见 requirements.txt
 - 本地模型：qwen3.5:4b（本机原生 Ollama，11434）
 
+## 开工自检
+
+`bash scripts/check_env.sh`：docker、端口、Ollama、venv 一次看完，四项都 OK 再开始。
+
 ## 目录
 
 - `L01`—`L10` 每个节点一个文件夹，放当天的链、对照笔记、note.md
