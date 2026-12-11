@@ -1,5 +1,7 @@
 # langchain-learn · LangChain 练习仓库
 
+> 当前版本：v1（2026-12-12 初版），环境基线见 `VERSIONS.md`。
+
 对应《X0 总计划学习》的 L01—L10，每周日 60 分钟：把手搓过的 RAG 知识点用框架重写一遍。
 两版代码放一起对照：手搓版在 gov-rag-service，框架版在这里。
 
